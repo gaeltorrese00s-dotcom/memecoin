@@ -1,0 +1,221 @@
+Received: from LV8P222MB1064.NAMP222.PROD.OUTLOOK.COM (::1) by
+ SJ2P222MB0841.NAMP222.PROD.OUTLOOK.COM with HTTPS; Sun, 14 Sep 2025 22:51:09
+ +0000
+Received: from AS4PR09CA0021.eurprd09.prod.outlook.com (2603:10a6:20b:5d4::19)
+ by LV8P222MB1064.NAMP222.PROD.OUTLOOK.COM (2603:10b6:408:1ee::19) with
+ Microsoft SMTP Server (version=TLS1_2,
+ cipher=TLS_ECDHE_RSA_WITH_AES_256_GCM_SHA384) id 15.20.9115.19; Sun, 14 Sep
+ 2025 22:51:07 +0000
+Received: from AM3PEPF0000A798.eurprd04.prod.outlook.com
+ (2603:10a6:20b:5d4:cafe::ca) by AS4PR09CA0021.outlook.office365.com
+ (2603:10a6:20b:5d4::19) with Microsoft SMTP Server (version=TLS1_3,
+ cipher=TLS_AES_256_GCM_SHA384) id 15.20.9115.21 via Frontend Transport; Sun,
+ 14 Sep 2025 22:51:05 +0000
+Authentication-Results: spf=pass (sender IP is 209.85.167.53)
+ smtp.mailfrom=gmail.com; dkim=pass (signature was verified)
+ header.d=gmail.com;dmarc=pass action=none header.from=gmail.com;compauth=pass
+ reason=100
+Received-SPF: Pass (protection.outlook.com: domain of gmail.com designates
+ 209.85.167.53 as permitted sender) receiver=protection.outlook.com;
+ client-ip=209.85.167.53; helo=mail-lf1-f53.google.com; pr=C
+Received: from mail-lf1-f53.google.com (209.85.167.53) by
+ AM3PEPF0000A798.mail.protection.outlook.com (10.167.16.103) with Microsoft
+ SMTP Server (version=TLS1_3, cipher=TLS_AES_256_GCM_SHA384) id 15.20.9115.13
+ via Frontend Transport; Sun, 14 Sep 2025 22:51:06 +0000
+X-IncomingTopHeaderMarker: OriginalChecksum:975599C22A9EFBBC2DEA9FAEB67A11B8776A17C7F52091D4D6D1E8B9031F30B2;UpperCasedChecksum:932199D8E7B8AF075CA9328224BA113682EDF548BC685108624DC156499BD328;SizeAsReceived:2726;Count:15
+Received: by mail-lf1-f53.google.com with SMTP id 2adb3069b0e04-55f7cd8ec2cso4230245e87.2
+        for <laloqbo2010@hotmail.com>; Sun, 14 Sep 2025 15:51:06 -0700 (PDT)
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed;
+        d=gmail.com; s=20230601; t=1757890266; x=1758495066; darn=hotmail.com;
+        h=to:subject:message-id:date:from:mime-version:from:to:cc:subject
+         :date:message-id:reply-to;
+        bh=4Edjldepo0Dm9Qz6VkUzRf42BxqeQxiyMXYs9SDCQCw=;
+        b=BxNtq7cpgj8QvFzXeB/SzHrPnwT2GSxOQbPwxDm6V2Ac6kzXY5pL6AxULNn2BLPCrt
+         EKCB7425OmHWrCW1w3xJloZuTXBSRZ8ufLRPs9Htg0t73revBRsFAxsPK+6GVNM4MCmd
+         dbY5qUerl3IKIzcCg5/pU4PwYRK8IjxyYPJpzPmgVLh9PVs4tvqD6sBIEknStNFMWhhX
+         RZgyxjR597PoMSpbJehcBqYhx67EoIp8luscV3nfGycQUKtE2pv/NiIZDZHPkE3ff1l/
+         ojXM8jdnBlpujeI5paBdXc5/iPqMvLtp46mUH7PZMkNHAOlc/ozmurxfqCyPo1c7ERc0
+         9n8Q==
+X-Google-DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed;
+        d=1e100.net; s=20230601; t=1757890266; x=1758495066;
+        h=to:subject:message-id:date:from:mime-version:x-gm-message-state
+         :from:to:cc:subject:date:message-id:reply-to;
+        bh=4Edjldepo0Dm9Qz6VkUzRf42BxqeQxiyMXYs9SDCQCw=;
+        b=duHmj28sa+Krf2S3I3QnyM5FH3QlChvV9GOL0yN8+hU1ZDuxU6a+w8Z7VuykLAFwJw
+         7iVfrLDg+8CEKgL7gLFCOhKbYBfxgH7rxcsX6bmGgq1ElAtJtgq3tcfH9ftFzvBKwQiJ
+         CH97vNdTnpvuZE3LPX5J6i8+3ngXIua+fhieToevecKvFt2i0yNmA1daavGaIkPBryp8
+         8t+CMldCzQgK38iArtnbTdb3dI3fVrpLxozGqt9u87GlkZxf+9Beowi8AZiiSIYH9dQL
+         TyJKvMvCNIFYjTLbCb3Y3/4vaSB4UblAmkABXnxRCa5Pum6Cl3byEUwIPTJZFxqIqwFH
+         UG8w==
+X-Gm-Message-State: AOJu0YzdKQIP0kC4RtbE2/jukSXL7OkptJyvKx3F0kh7oWcm0aT70dtS
+	VZwEfO39Nj4lA8Nfq/muJ/4KAL0eL6qtYlbqcQDhvicNX19Jj/IaoHiTQm1qXLIUeuUt1ZLvtMg
+	RcmQfkE5UgPQ8bCtcZdQMCNNj1qnz9JuFIVNIN6M=
+X-Gm-Gg: ASbGncvCE4N2ln77+w/leYEuxnJyUo4On5o8FNM3aI9bcUTWd+w19336J+ENaWLN1k3
+	y7RDz9I04joZ6uAnUm4lCZf73bl643hybwsg7RwoC+dznujo9y4MD8RuCifPpTiTLgjAGoH/wde
+	w55j1yg2qM0mbWShZ9BVGt5M5cXRQHjA8rIHK4f0K+fKzpnrUnXkC11CM9BqDYqyP1rwg5rwbWq
+	fXfV+kA
+X-Google-Smtp-Source: AGHT+IEmocwpcuYMD16xUYbBsdTLdAnuARmuBg5mm2dpCiwpvGlVAfANU8xZqhxO+itcEkzHh7u0R/m36lfEzAlbCeo=
+X-Received: by 2002:a05:6512:3047:b0:561:8eb1:f502 with SMTP id
+ 2adb3069b0e04-5704bec64a0mr3128930e87.18.1757890265776; Sun, 14 Sep 2025
+ 15:51:05 -0700 (PDT)
+From: Cristian Carmona <cristian20.cc89@gmail.com>
+Date: Sun, 14 Sep 2025 17:50:54 -0500
+X-Gm-Features: Ac12FXyqnVJ7m4z7i1XRVGaGMEOoA5B830Wj2n6nPqiSXCSjAoDTfZXkVaFLn-4
+Message-ID: <CANajc55s_nPK8Cgtf4U74g-7a10HjMvWMGTSeXpXYi9+TBhm5A@mail.gmail.com>
+Subject:
+To: laloqbo2010@hotmail.com
+Content-Type: multipart/alternative; boundary="000000000000d88886063ecab804"
+X-IncomingHeaderCount: 15
+Return-Path: cristian20.cc89@gmail.com
+X-MS-Exchange-Organization-ExpirationStartTime: 14 Sep 2025 22:51:06.6476
+ (UTC)
+X-MS-Exchange-Organization-ExpirationStartTimeReason: OriginalSubmit
+X-MS-Exchange-Organization-ExpirationInterval: 1:00:00:00.0000000
+X-MS-Exchange-Organization-ExpirationIntervalReason: OriginalSubmit
+X-MS-Exchange-Organization-Network-Message-Id: a9bd025d-bc4f-4a1d-7bbf-08ddf3e130af
+X-EOPAttributedMessage: 0
+X-EOPTenantAttributedMessage: 84df9e7f-e9f6-40af-b435-aaaaaaaaaaaa:0
+X-MS-Exchange-Organization-MessageDirectionality: Incoming
+X-MS-PublicTrafficType: Email
+X-MS-TrafficTypeDiagnostic: AM3PEPF0000A798:EE_|LV8P222MB1064:EE_|SJ2P222MB0841:EE_
+X-MS-Exchange-Organization-AuthSource: AM3PEPF0000A798.eurprd04.prod.outlook.com
+X-MS-Exchange-Organization-AuthAs: Anonymous
+X-MS-UserLastLogonTime: 9/14/2025 10:47:21 PM
+X-MS-Office365-Filtering-Correlation-Id: a9bd025d-bc4f-4a1d-7bbf-08ddf3e130af
+X-MS-Exchange-EOPDirect: true
+X-Sender-IP: 209.85.167.53
+X-SID-PRA: CRISTIAN20.CC89@GMAIL.COM
+X-SID-Result: PASS
+X-MS-Exchange-Organization-SCL: 5
+X-Microsoft-Antispam: BCL:0;ARA:1444111002|970799057|13020799006|2100799027|55200799016|461199028|2700799029|9400799033|9020799016|47200799021|58200799018|4302099013|3412199025|440099028|17072799003|1602099012|1380799030|1370799030|1360799030;
+X-MS-Exchange-CrossTenant-OriginalArrivalTime: 14 Sep 2025 22:51:06.6434
+ (UTC)
+X-MS-Exchange-CrossTenant-Network-Message-Id: a9bd025d-bc4f-4a1d-7bbf-08ddf3e130af
+X-MS-Exchange-CrossTenant-Id: 84df9e7f-e9f6-40af-b435-aaaaaaaaaaaa
+X-MS-Exchange-CrossTenant-AuthSource: AM3PEPF0000A798.eurprd04.prod.outlook.com
+X-MS-Exchange-CrossTenant-AuthAs: Anonymous
+X-MS-Exchange-CrossTenant-FromEntityHeader: Internet
+X-MS-Exchange-CrossTenant-RMS-PersistedConsumerOrg: 00000000-0000-0000-0000-000000000000
+X-MS-Exchange-Transport-CrossTenantHeadersStamped: LV8P222MB1064
+X-MS-Exchange-Transport-EndToEndLatency: 00:00:02.5640626
+X-MS-Exchange-Processed-By-BccFoldering: 15.20.9094.017
+X-Microsoft-Antispam-Mailbox-Delivery:
+	ucf:0;jmr:0;ex:0;auth:1;dest:J;OFR:SpamFilterAuthJ;ENG:(5062000311)(920221119095)(90000117)(920221120095)(90005022)(91005020)(91035115)(9050020)(9100341)(944500132)(4810010)(4910033)(9610028)(9560006)(10180024)(9320005)(9245025)(120001);RF:JunkEmail;
+X-Message-Delivery: Vj0xLjE7dXM9MDtsPTA7YT0wO0Q9MjtHRD0xO1NDTD02
+X-Microsoft-Antispam-Message-Info:
+	=?utf-8?B?TWxycmUvNXJlYTV2UGZvRGplQUlIK2FTM2JTaWtmb3I5VjVKVktXcHl5ZXBM?=
+ =?utf-8?B?VHFSOUlKVEhFVkVBZ1laWmQrb3M5UEdpa0pPeE9scktFVFE2VjlLV1ZINFZO?=
+ =?utf-8?B?bkhDc0psZTQ2bmhnL3dRZVEwS1poQmJnVmJJaUZGL21OTUVtQUFJc0xlNmx2?=
+ =?utf-8?B?bGQ0WXhuazREOCt0VmUwcWVRM2hJUW53QXlIaGRJb0hqRlRIUlEyL1k4dlFH?=
+ =?utf-8?B?WWRlODJMMjFidHAybWhRcHdzZ01oV0lSelNPcFFkRWZSRGY0eE1GV3o4Q3Jv?=
+ =?utf-8?B?bWRXbktTYWdJaTJFdFFZb0JPWnJ0anNhODMzTlhPVG5ZcW11SHQyQ1VFRDc1?=
+ =?utf-8?B?eUZONjM2Q3VjaVJncVFtVW5sdmxOZ2FoMUN0Nzh3OTQwK0NuTkdLKy9kZDdR?=
+ =?utf-8?B?enpyU0Y0cjM5RVY0VlppZlVaZXlQcXppTUtiKzFwNUZIdzZjcWs5OEVyQUFO?=
+ =?utf-8?B?T1FFUHRwQkVzU2Jkc1lwU1RBd1ZIbmJqRmtXYzZoUVJaQW96QzZvc29HaGxV?=
+ =?utf-8?B?WU1aOXc5THhha0dUTmZZQnlFNXlVQTBHTGo2Q3FIbU54T3ppZzJHZW9PWXVP?=
+ =?utf-8?B?UmtUUnYyTXJmUlRIZW42a29IaU9zM2FPNGw0dTFzVzFtZUV6L0dqdzVsRjYx?=
+ =?utf-8?B?VVNmY3ZuN09XS2c1RHJ1dStPRW44Q2N3MVhWWndtVU43am9XOGw0bE44YTFQ?=
+ =?utf-8?B?YlhhT0xWdlNrSUw3enR3WlE4YzhMaTJCUjEza0JkQmx3dm5pa1hFRGZ5djVn?=
+ =?utf-8?B?VlhxUkpPNm1BZjZ1M29TaitNWVV2ZDlRNWhRSXZHQnQrV0NKQkhxMk53ekgy?=
+ =?utf-8?B?OTBqOFFsQkxPZzQvcHVrMC9BTFNxdGxaRjMzR3BkUjlNWnU4MEtqWTM4S0Vs?=
+ =?utf-8?B?S0ZyUncxbm5GMFV6cXJNamptWjI2SExZQ1U3enNpTDEvOHYvQlY3WUtCSU9E?=
+ =?utf-8?B?WnNZMWN4MWcwLzdXaURKT0FWcVpvZmV3VmdlbHFoSElWL0NkajE0YmVxWXNK?=
+ =?utf-8?B?bGp0MW5XbURDUndvNCtWNWhzK0lEdGQxQjB1QnJ1VGxGdk1qNTduT2JNQXZ5?=
+ =?utf-8?B?aUVPU1hjNGRNTWVjOXRjUFZTWW9NZkl6eGtnWjIwU21PV1d1UndJMUc0SGda?=
+ =?utf-8?B?VkpFMU1qbzNYYjZzQ0Z1VWNyYzRVa3FLY3BrdVRlM1F4UnBjdWU5WlM5Kzhw?=
+ =?utf-8?B?TTZ5ZGpreDhRV3hKb1NMMC9tTnBqdG9KRWdYaHlsaG1EVnZNeTR0WEM0Z2Ro?=
+ =?utf-8?B?SThxSUNQcmtJeVJYUXd1MnNDMUZTdXhZMUN6R2ZzRkl6OUFmeS9DeWp4VUFR?=
+ =?utf-8?B?bVNzQjVyYXFRMGU1ZmU0WHBBUTRYeS9rb0JBNjN5bDR4eTNqb29YKzEyY1pk?=
+ =?utf-8?B?VGE0YzlzQVpZdDZuUEEwblBFd1daYU14cndCZGREczVxc3J5dTVjWStKMDNB?=
+ =?utf-8?B?ZzhtSmh3MVZKaElnK0JHbjdQbTJmRk1yQzNLcDV0cDNTYy9GVnJyYUt2cnIz?=
+ =?utf-8?B?TXp0N010eGdmcXlNRmpOUEplYlNrbXA0WjlCbTgxcVVTMndtdWtvQjRoaUlK?=
+ =?utf-8?B?bXIyZ09sYjhUeXJoNnFHNzg1VGJkdm1iK0h5UzJ5TnMvUE5KZG85aVphMHRS?=
+ =?utf-8?B?VGpEVDZYUzEvKytSd1U1SzlmbFp2RXVIOC8ySUVnRWhYQWNySEYxaVhsTzda?=
+ =?utf-8?B?a2ZVWWROT1BqeXNza3N0L1JtbFdZd0xYczk4bHEvcjVscDZMaGFWVXhTajZz?=
+ =?utf-8?B?Nkx5NFpjRVdybGZ6UGs0WCs4U0JXN2VyOGNtZEhaWnlEZTZ4ZklCTzA4Z2Mv?=
+ =?utf-8?B?UFpnU2g4OTRJRktqeHFjejR5SVB0b2VZZThXKzZWTEFSYzAvSmxGNGpLTm5H?=
+ =?utf-8?B?NVF1RGFpUFdaNkVJTzRCWG40U3RSeG9CNVM4UzVsWC9kNGlEbGtFNDV1THEv?=
+ =?utf-8?B?Y0JiV09JRUFkM3MrbytjUmkxVXcxZThiOFMwUDdzUlZ1RnZueGZlMTVYdkVs?=
+ =?utf-8?B?bVRzaklVUjRuU2pneDd5L3JhVkJSUWZMU1ZxZFdyaXVESjgwMVhTSmhvTExz?=
+ =?utf-8?B?MWltUzZqLytwTWlLelRJRzdBVFlHNUZkQ0ZodXhoYlo0aTlrRWxEeUEzd1Vk?=
+ =?utf-8?B?QnFML2t4OFVYUVNZZ2t4a3IyQXFEdTR4amdMTlFROFRtUktRWTBWQmVPbzBi?=
+ =?utf-8?B?QWhRUkhuOEJzLzc0MnBBRDFKTzA5VFFqTU5DOCsyYWt2Y0F0SmxYZzh5RUpr?=
+ =?utf-8?B?WFFmVGc5QmVsY0ZIOE9waUlEZWp2eHVSVW5lbkd2eHYrT2ZwUjBQNTZxSHZN?=
+ =?utf-8?B?NjJWOTZyTXQ1SFNVRkc2ZjJ2aEhILzEzYkJpS0ZKbzBXMEwwVDNDaE9hbkFl?=
+ =?utf-8?B?cGxDcFUrQmZqNVFiamNoNnpwdVozK2FJMDdzVUNGMTVWYS9hRXMwMWw3ZDEv?=
+ =?utf-8?B?a0hwVjNyUTc3ZHlTU3JLbldTSGMycGFsbnJtdDVvVk14V0hEeDYvNmxIQU52?=
+ =?utf-8?B?MVJHQ2pQeTVTNU1HR1RGdURsb1ljVVhpNHAvYXYrS0hrdUtrSHAvVyt1MnJU?=
+ =?utf-8?B?QWVRS3h0Y2VPZjJqUmtpUFVlU2EwdHJVQ1oxRDNEOW1WTnVpUEJaa0tYNFhi?=
+ =?utf-8?B?VSs4UHI5VEhiRjFNT3lsRlNVNGYzRTJST20vRjl5bnA2NWJaZ0xoZTdkZFBY?=
+ =?utf-8?B?Q2w3MnJzQnZYeVE4bkxzYjMxeGNwWUpiMWJmSVZMZGsyRFVvRG5TNEVXMG1U?=
+ =?utf-8?B?bGNON1puWkV0cnM1YjhUcXlYUXpLWWZzRExQMGt4TnYvT3ZIL0RYb2RwY0I5?=
+ =?utf-8?B?cFVSYnVPYkMrOVF2Zkx1UkJMVFNtaVN4V2NvM2hRanhyWU5Db0h3RUZNSGha?=
+ =?utf-8?B?UWlqeUlmZEEzQStwMk5YRjlVZmp5azlKdENzNjEwYkVJWHhBTlBCM1dGK0Mx?=
+ =?utf-8?B?ZUF0YWJuK3Q5UTZxdUEwVjZ0dUtkQzcveDI3YkJIRDUwZzVqZldVQllmd3hY?=
+ =?utf-8?B?T1FuU0szZ3Q3V0JpL21vZGQ4Y2g3dkdLWThtSjFNTHhtc213dDVEN0h2VVFG?=
+ =?utf-8?B?M0VycmFmYmkvUTJMbWhhMDB4OVNUMlkrdE41TUFZWlpoNWdSU254dm5GWmc4?=
+ =?utf-8?B?OG5STnBtUDBVcEhqaDNmcjl4NUMyNUkxNU1xRTdxQ1FPVjd0RFRIbGtWUWVS?=
+ =?utf-8?B?VmUzL2hVazFoSm83WWtTTEVJRllQZVhtYTZyQ1kxVElsbm12cUZTbmhRMURq?=
+ =?utf-8?B?UXdwR2Z4TE9tRG9HZlVVUTNwREpjVmYwTTdhTUJLM2VzWGFJQWJWNWRydHNz?=
+ =?utf-8?B?NGJQNkZqNW5FQy9rWG92SThyUkU4c05HZk1rcEJYenJUUVN6Yks1VWwwZmtv?=
+ =?utf-8?Q?=3D?=
+MIME-Version: 1.0
+
+--000000000000d88886063ecab804
+Content-Type: text/plain; charset="UTF-8"
+Content-Transfer-Encoding: quoted-printable
+
+{
+  "name": "Mexicoin",
+  "symbol": "MXC",
+  "description": "Nuestra meme coin nace con el esp=C3=ADritu festivo y reb=
+elde
+de M=C3=A9xico, uniendo tradici=C3=B3n y tecnolog=C3=ADa. Inspirada en la i=
+ndependencia,
+la revoluci=C3=B3n y la esencia de nuestra cultura, esta criptomoneda no so=
+lo
+busca ser un s=C3=ADmbolo patrio digital, sino tambi=C3=A9n una forma diver=
+tida de
+conectar a la comunidad en el mundo de las finanzas descentralizadas.",
+  "image": "https://i.postimg.cc/MHRm4F5k/20250914-173021-0000.png",
+  "external_url": "",
+  "seller_fee_basis_points": 0,
+  "attributes": [],
+  "properties": {
+    "creators": null
+  }
+}
+
+--000000000000d88886063ecab804
+Content-Type: text/html; charset="UTF-8"
+Content-Transfer-Encoding: quoted-printable
+
+<meta http-equiv=3D"Content-Type" content=3D"text/html; charset=3Dutf-8"><d=
+iv dir=3D"auto"><span style=3D"font-size:17px">{</span><br>
+<span style=3D"font-size:17px">&nbsp; &quot;name&quot;: &quot;Mexicoin&quot=
+;,</span><br>
+<span style=3D"font-size:17px">&nbsp; &quot;symbol&quot;: &quot;MXC&quot;,<=
+/span><br>
+<span style=3D"font-size:17px">&nbsp; &quot;description&quot;: &quot;Nuestr=
+a meme coin nace con el esp=C3=ADritu festivo y rebelde de M=C3=A9xico, uni=
+endo tradici=C3=B3n y tecnolog=C3=ADa. Inspirada en la independencia, la re=
+voluci=C3=B3n y la esencia de nuestra cultura, esta criptomoneda no solo bu=
+sca ser un s=C3=ADmbolo patrio digital, sino tambi=C3=A9n una forma diverti=
+da de conectar a la comunidad en el mundo de las finanzas descentralizadas.=
+&quot;,</span><br>
+<span style=3D"font-size:17px">&nbsp; &quot;image&quot;: &quot;<a href=3D"h=
+ttps://i.postimg.cc/MHRm4F5k/20250914-173021-0000.png">https://i.postimg.cc=
+/MHRm4F5k/20250914-173021-0000.png</a>&quot;,</span><br>
+<span style=3D"font-size:17px">&nbsp; &quot;external_url&quot;: &quot;&quot=
+;,</span><br>
+<span style=3D"font-size:17px">&nbsp; &quot;seller_fee_basis_points&quot;: =
+0,</span><br>
+<span style=3D"font-size:17px">&nbsp; &quot;attributes&quot;: [],</span><br=
+>
+<span style=3D"font-size:17px">&nbsp; &quot;properties&quot;: {</span><br>
+<span style=3D"font-size:17px">&nbsp;&nbsp;&nbsp; &quot;creators&quot;: nul=
+l</span><br>
+<span style=3D"font-size:17px">&nbsp; }</span><br>
+<span style=3D"font-size:17px">}</span><br><br></div>
+
+--000000000000d88886063ecab804--
